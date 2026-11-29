@@ -73,36 +73,6 @@
    "code": "showa",
    "items": [
     {
-     "no": "291",
-     "title": "編集用",
-     "slug": "showa-291",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-291/"
-    },
-    {
-     "no": "292",
-     "title": "編集用",
-     "slug": "showa-292",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-292/"
-    },
-    {
-     "no": "293",
-     "title": "編集用",
-     "slug": "showa-293",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-293/"
-    },
-    {
-     "no": "294",
-     "title": "編集用",
-     "slug": "showa-294",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-294/"
-    },
-    {
-     "no": "295",
-     "title": "編集用",
-     "slug": "showa-295",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-295/"
-    },
-    {
      "no": "296",
      "title": "編集用",
      "slug": "showa-296",
@@ -139,36 +109,6 @@
    "label": "たぬき",
    "code": "tanuki",
    "items": [
-    {
-     "no": "151",
-     "title": "会社都合と国保の3割_完成2",
-     "slug": "tanuki-151",
-     "url": "https://akonomi67.github.io/kuroko-viewer-tanuki/tanuki-151/"
-    },
-    {
-     "no": "152",
-     "title": "省エネ基準に合わない新築の減税_完成2",
-     "slug": "tanuki-152",
-     "url": "https://akonomi67.github.io/kuroko-viewer-tanuki/tanuki-152/"
-    },
-    {
-     "no": "153",
-     "title": "ゼット世代の口座晒し_完成2",
-     "slug": "tanuki-153",
-     "url": "https://akonomi67.github.io/kuroko-viewer-tanuki/tanuki-153/"
-    },
-    {
-     "no": "154",
-     "title": "離婚後の養育費と財産分与_完成2",
-     "slug": "tanuki-154",
-     "url": "https://akonomi67.github.io/kuroko-viewer-tanuki/tanuki-154/"
-    },
-    {
-     "no": "155",
-     "title": "遺産を受け継いだ5年後_完成2",
-     "slug": "tanuki-155",
-     "url": "https://akonomi67.github.io/kuroko-viewer-tanuki/tanuki-155/"
-    },
     {
      "no": "156",
      "title": "結婚後に出てきた相手の借金_完成2",
@@ -482,6 +422,6 @@
    ]
   }
  ],
- "total": 72,
- "ready": 63
+ "total": 62,
+ "ready": 53
 }
