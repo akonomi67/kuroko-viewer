@@ -6,36 +6,6 @@
    "code": "jiken",
    "items": [
     {
-     "no": "151",
-     "title": "編集用",
-     "slug": "jiken-151",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-151/"
-    },
-    {
-     "no": "152",
-     "title": "編集用",
-     "slug": "jiken-152",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-152/"
-    },
-    {
-     "no": "153",
-     "title": "編集用",
-     "slug": "jiken-153",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-153/"
-    },
-    {
-     "no": "154",
-     "title": "編集用",
-     "slug": "jiken-154",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-154/"
-    },
-    {
-     "no": "155",
-     "title": "編集用",
-     "slug": "jiken-155",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-155/"
-    },
-    {
      "no": "156",
      "title": "編集用",
      "slug": "jiken-156",
@@ -64,43 +34,6 @@
      "title": "編集用",
      "slug": "jiken-160",
      "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-160/"
-    }
-   ]
-  },
-  {
-   "channel": "昭和プレイバック",
-   "label": "昭和プレイバック",
-   "code": "showa",
-   "items": [
-    {
-     "no": "296",
-     "title": "編集用",
-     "slug": "showa-296",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-296/"
-    },
-    {
-     "no": "297",
-     "title": "編集用",
-     "slug": "showa-297",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-297/"
-    },
-    {
-     "no": "298",
-     "title": "編集用",
-     "slug": "showa-298",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-298/"
-    },
-    {
-     "no": "299",
-     "title": "編集用",
-     "slug": "showa-299",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-299/"
-    },
-    {
-     "no": "300",
-     "title": "編集用",
-     "slug": "showa-300",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-300/"
     }
    ]
   },
@@ -422,6 +355,6 @@
    ]
   }
  ],
- "total": 62,
- "ready": 53
+ "total": 52,
+ "ready": 43
 }
