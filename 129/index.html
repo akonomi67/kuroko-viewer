@@ -1,0 +1,133 @@
+<title>ロードスターを勧めない理由</title>
+<style>
+:root{--bg:#f6f4f1;--panel:#fffefc;--ink:#1c1a19;--dim:#6e6862;--line:#e2ded7;--accent:#b8422f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17161a;--panel:#201e23;--ink:#ece8e4;--dim:#9b948d;--line:#33303a;--accent:#e0705a}}
+:root[data-theme="dark"]{--bg:#17161a;--panel:#201e23;--ink:#ece8e4;--dim:#9b948d;--line:#33303a;--accent:#e0705a}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;-webkit-text-size-adjust:100%;
+  font:16px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+h1{font-size:17px;margin:4px 0 14px;font-weight:600;letter-spacing:.02em}
+.meta{color:var(--dim);font-size:13px;font-weight:400;margin-left:8px}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:12px;position:relative;
+  min-height:40vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:46px 20px 26px;box-shadow:0 2px 14px rgba(0,0,0,.10)}
+#now{margin:0;text-align:center;white-space:pre-wrap;word-break:break-word;font-weight:700;
+  font-size:clamp(23px,5.4vw,42px);line-height:1.5;letter-spacing:.01em}
+#nextline{margin:16px 0 0;text-align:center;white-space:pre-wrap;word-break:break-word;
+  color:var(--dim);font-size:clamp(13px,2.8vw,17px);line-height:1.6}
+.badge{position:absolute;left:12px;top:12px;background:rgba(127,127,127,.16);color:var(--dim);
+  font-size:12px;padding:3px 9px;border-radius:20px;line-height:1.6;letter-spacing:.04em}
+.bar{display:flex;align-items:center;gap:10px;margin:12px 0 6px;flex-wrap:wrap}
+button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;
+  padding:9px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.play{background:var(--accent);color:#fff;border-color:transparent;min-width:80px;font-weight:600}
+.time{font-variant-numeric:tabular-nums;color:var(--dim);font-size:13px;margin-left:auto}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.marks{position:relative;height:7px;margin:2px 0 14px}
+.marks i{position:absolute;top:0;width:1px;height:7px;background:var(--line)}
+.tabs{display:flex;gap:6px;margin:18px 0 10px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;
+  color:var(--ink);padding:7px 12px;font-weight:600}
+.list{max-height:46vh;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel);
+  -webkit-overflow-scrolling:touch}
+.row{display:flex;gap:12px;padding:11px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:last-child{border-bottom:0}
+.row:hover{background:rgba(127,127,127,.07)}
+.row.on{background:rgba(184,66,47,.12)}
+.row b{color:var(--dim);font-variant-numeric:tabular-nums;font-weight:500;font-size:13px;
+  min-width:48px;flex:none;padding-top:2px}
+.row span{white-space:pre-wrap;flex:1;font-size:16px;line-height:1.65}
+.tip{color:var(--dim);font-size:12.5px;margin:10px 2px 0}
+@media(max-width:620px){.wrap{padding:10px}.time{font-size:12px}
+  .bar button{padding:9px 11px;font-size:14px}.stage{padding:42px 14px 22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<div class="wrap">
+<h1 id="ttl"></h1>
+<div class="stage"><div class="badge" id="bdg"></div>
+  <p id="now"></p><p id="nextline"></p></div>
+<div class="bar">
+  <button class="play" id="pp">▶ 再生</button>
+  <button id="pv">◀ 前の字幕</button>
+  <button id="nx">次の字幕 ▶</button>
+  <button id="sp">等速</button>
+  <span class="time" id="tm">0:00 / 0:00</span>
+</div>
+<input type="range" id="sk" min="0" max="1000" value="0">
+<div class="marks" id="mk"></div>
+<div class="tabs"><button class="on">字幕</button></div>
+<div class="list" id="subs"></div>
+<p class="tip">スペース＝再生/停止　←→＝5秒送り　↑↓＝字幕送り。字幕をタップするとそこへ飛びます。</p>
+</div>
+<audio id="a" src="audio.mp3" preload="auto"></audio>
+<script>
+const D={"name": "ロードスターを勧めない理由", "file": "129_ロードスターを勧めない理由", "dur": 823.0333125, "segs": [], "subs": [{"t": 0.0, "x": "こんにちは、「となりの車屋さん」の店長です。"}, {"t": 3.433333333333333, "x": "今日の車はマツダのロードスターです。"}, {"t": 6.933333333333334, "x": "先に答えを言いますと、毎日の足の一台としては店長は止めます。"}, {"t": 12.6, "x": "ただし乗ってはいけない車だと言うつもりはありません。"}, {"t": 16.233333333333334, "x": "条件がそろうかたには、むしろ喜んでお出しします。"}, {"t": 20.633333333333333, "x": "若いころに雑誌で眺めて、いつか乗りたいと思っていた。"}, {"t": 24.933333333333334, "x": "そういうお声を、このところ何度もいただきました。"}, {"t": 28.733333333333334, "x": "だから今日は、止める理由を数字で1つずつ並べます。"}, {"t": 33.36666666666667, "x": "座る位置の低さと、2人しか乗れないこと、それに荷物の入る量です。"}, {"t": 39.03333333333333, "x": "屋根の開け閉めと、手で変える変速の話もします。"}, {"t": 43.333333333333336, "x": "最後にそれでも乗りたいかたへの条件をお出しします。"}, {"t": 47.333333333333336, "x": "代わりに見てほしい車の名前も、マツダの表で確かめてきました。"}, {"t": 54.3, "x": "ロードスターは屋根を開けて走れる2人乗りの車です。"}, {"t": 58.63333333333333, "x": "今の形は4代目で、エンジンはこの車のために作った1.5リットルです。"}, {"t": 64.53333333333333, "x": "力は136馬力あり、軽い車体をよく引っぱります。"}, {"t": 69.4, "x": "燃料はハイオクと呼ばれる無鉛プレミアムガソリンです。"}, {"t": 73.46666666666667, "x": "ドアは左右に1枚ずつで、全部で2枚です。"}, {"t": 77.6, "x": "前と後ろの重さの割合を、50対50にそろえて作ってあります。"}, {"t": 82.96666666666667, "x": "軽い車を思いどおりに動かす楽しさが、この車の芯です。"}, {"t": 88.13333333333334, "x": "いちばん手ごろなSは295万9000円です。"}, {"t": 92.76666666666667, "x": "ただこのSは手で変える6速の形しかありません。"}, {"t": 97.13333333333334, "x": "オートマを選べるのはS Special Packageからになります。"}, {"t": 101.43333333333334, "x": "その値段は326万7000円で、Sより30万8000円高くなります。"}, {"t": 107.8, "x": "本革の座席が付く上の形のオートマは367万4000円です。"}, {"t": 113.96666666666667, "x": "いちばん走りに振ったRSは手で変える形だけで374万円です。"}, {"t": 120.53333333333333, "x": "どれもメーカー希望小売価格で、消費税が入った値段です。"}, {"t": 125.33333333333333, "x": "このほかにリサイクルの料金として1万4330円がかかります。"}, {"t": 130.6, "x": "重さはSで1010キロ、オートマの形で1070キロです。"}, {"t": 135.53333333333333, "x": "軽く作ってあるぶん、走らせると本当に気持ちのいい車です。"}, {"t": 142.23333333333332, "x": "1つ目の理由は座る位置の低さです。"}, {"t": 145.8, "x": "地面から屋根のてっぺんまでは1235ミリしかありません。"}, {"t": 150.63333333333333, "x": "大人の胸のあたりに屋根が来る高さです。"}, {"t": 153.9, "x": "マツダ自身も低く作り込んだ座る位置だと案内しています。"}, {"t": 158.53333333333333, "x": "座面の高さそのものの数字は公式の表には載っていません。"}, {"t": 162.9, "x": "そこでマツダのCX-30と比べてみます。"}, {"t": 166.7, "x": "CX-30の高さは1540ミリで、ロードスターより305ミリ高い車です。"}, {"t": 174.13333333333333, "x": "およそ30センチの差は、ひざから下の長さに近いものです。"}, {"t": 178.96666666666667, "x": "低い車に乗る時は腰を深く落としてから足を入れます。"}, {"t": 183.33333333333334, "x": "降りる時は低い所から体を持ち上げることになります。"}, {"t": 187.36666666666667, "x": "ひざや腰に痛みがあるかたには毎回の重い仕事になります。"}, {"t": 192.36666666666667, "x": "雨の日に傘をたたみながらでは、なおさら大変です。"}, {"t": 196.6, "x": "座席の前の高さを変える仕組みは運転席に付いています。"}, {"t": 201.3, "x": "ハンドルも上下と前後に動かせる作りです。"}, {"t": 204.66666666666666, "x": "それでも座る位置そのものが高くなるわけではありません。"}, {"t": 208.53333333333333, "x": "車の底と地面のすき間は140ミリで、段差には気を使います。"}, {"t": 214.23333333333332, "x": "低い座面は見えかたにも響きます。"}, {"t": 217.06666666666666, "x": "前にトラックがいると、その先の信号が隠れがちです。"}, {"t": 221.5, "x": "交差点で右に曲がる時も、向こうから来る車が見えにくくなります。"}, {"t": 226.7, "x": "駐車場では、となりの大きな車の陰から人が出てくることもあります。"}, {"t": 231.56666666666666, "x": "目の高さが低いぶん、早めにゆっくり進む心がけが要ります。"}, {"t": 237.93333333333334, "x": "2つ目の理由は座席が2つしかないことです。"}, {"t": 241.9, "x": "乗れるのは運転するかたと助手席の一人だけです。"}, {"t": 246.16666666666666, "x": "後ろの席ははじめから付いていません。"}, {"t": 249.16666666666666, "x": "お孫さんを駅まで迎えに行く、という使いかたはできません。"}, {"t": 253.83333333333334, "x": "ご夫婦で出かけて、帰りに友だちを送ることもできません。"}, {"t": 258.3, "x": "病院の帰りに近所のかたを乗せる、というのも無理です。"}, {"t": 262.73333333333335, "x": "家にもう一台の車があれば、困らないかもしれません。"}, {"t": 267.03333333333336, "x": "一台だけで暮らすなら、ここは大きな分かれ目になります。"}, {"t": 271.6, "x": "中の横幅は1425ミリで、2人で座ると肩の近さを感じます。"}, {"t": 277.96666666666664, "x": "天井までの高さは1055ミリで、帽子をかぶると近く感じます。"}, {"t": 283.1, "x": "2つの席とも、シートベルトの締め忘れを知らせる仕組みが付いています。"}, {"t": 288.03333333333336, "x": "ほかに乗る人が誰もいない暮らしかどうかを、まず考えてみてください。"}, {"t": 294.73333333333335, "x": "3つ目の理由は荷物の入る量です。"}, {"t": 298.23333333333335, "x": "後ろのトランクはおよそ130リットルと案内されています。"}, {"t": 302.3333333333333, "x": "54センチと40センチと20センチの旅行かばんを、2つ積める深さです。"}, {"t": 308.56666666666666, "x": "旅の荷物としては、2人ぶんでちょうどの量です。"}, {"t": 312.6666666666667, "x": "ボンネットとトランクのふたは、軽いアルミで作ってあります。"}, {"t": 316.9, "x": "ただ大きな買い物にはまったく足りません。"}, {"t": 320.1333333333333, "x": "お米の袋とトイレットペーパーで、だいたい埋まってしまいます。"}, {"t": 324.6666666666667, "x": "座席の後ろには、ふたの付いた小物入れが左右にあります。"}, {"t": 329.1666666666667, "x": "飲み物を置く所は、SとNR-Aで1つ、ほかの形で2つの取り外し式です。"}, {"t": 336.03333333333336, "x": "それでも折りたたみの車いすを積むのは難しいでしょう。"}, {"t": 340.1333333333333, "x": "ご家族の通院で車いすを運ぶかたには、勧められません。"}, {"t": 344.96666666666664, "x": "もう1つ値段に入っている道具はパンクを直す道具と工具です。"}, {"t": 350.2, "x": "車を持ち上げるジャッキは、値段に入っていません。"}, {"t": 354.2, "x": "タイヤの交換は、お店や助けを呼ぶ前提で考えておきましょう。"}, {"t": 360.5, "x": "4つ目の理由は屋根の開け閉めです。"}, {"t": 363.8333333333333, "x": "ロードスターの屋根は布でできたソフトトップです。"}, {"t": 367.3333333333333, "x": "閉めた時の後ろの窓は、ガラスでできています。"}, {"t": 371.3333333333333, "x": "開ける時は真ん中の留め具を外して後ろへ倒します。"}, {"t": 375.6333333333333, "x": "ばねが助けてくれるので、座ったままで軽く開け閉めできます。"}, {"t": 380.3666666666667, "x": "開け閉めに合わせて、横の窓の位置も自動で合わせてくれます。"}, {"t": 385.03333333333336, "x": "マツダはそう案内していて、実際に力はあまり要りません。"}, {"t": 389.6666666666667, "x": "ただし体をひねって腕を後ろへ伸ばす動きが入ります。"}, {"t": 394.4, "x": "肩が上がりにくいかたは、ここで手が止まることがあります。"}, {"t": 398.8333333333333, "x": "急な雨で信号待ちの間に閉めたい場面もあるでしょう。"}, {"t": 403.0, "x": "お店で座ったまま開けて閉めるところを何度か試してください。"}, {"t": 407.23333333333335, "x": "屋根を開けて走る時の風を和らげる板も、取り外し式で付いています。"}, {"t": 412.76666666666665, "x": "ボタン1つで屋根が動く、ロードスターRFという車もあります。"}, {"t": 418.23333333333335, "x": "挟み込みを防ぐ仕組みが付いていて、肩の負担はぐっと減ります。"}, {"t": 423.3, "x": "ただし値段は385万円からで、オートマなら388万3000円です。"}, {"t": 430.1, "x": "エンジンは2.0リットルになり、トランクは約116リットルです。"}, {"t": 435.56666666666666, "x": "高さは1245ミリで、低い座面という点は変わりません。"}, {"t": 442.26666666666665, "x": "5つ目の理由は手で変える変速の形です。"}, {"t": 446.23333333333335, "x": "ロードスターは手で変える6速の形が中心の車です。"}, {"t": 450.8666666666667, "x": "左足でクラッチを踏み、左手でレバーを動かします。"}, {"t": 455.1, "x": "坂道の発進では、車が下がらないよう助ける仕組みはあります。"}, {"t": 460.2, "x": "それでも渋滞の中で何度も左足を使うのは疲れるものです。"}, {"t": 465.03333333333336, "x": "そして70代のかたにいちばん知ってほしい所がここです。"}, {"t": 469.3666666666667, "x": "アクセルとブレーキの踏み間違いに備える仕組みがあります。"}, {"t": 473.46666666666664, "x": "マツダの呼び名はAT誤発進抑制制御です。"}, {"t": 477.76666666666665, "x": "この仕組みはオートマの形にだけ付いています。"}, {"t": 481.0, "x": "手で変える形では、どの値段の形にも付きません。"}, {"t": 485.23333333333335, "x": "信号で止まるたびにエンジンを止める仕組みも、オートマだけです。"}, {"t": 490.1333333333333, "x": "オートマには、ハンドルの裏で段を変えるスイッチも付きます。"}, {"t": 494.5, "x": "ですから乗るならオートマの一択だと店長は考えます。"}, {"t": 498.6, "x": "いちばん安いSは選べないことを、覚えておいてください。"}, {"t": 504.43333333333334, "x": "一方で安全の装置は思ったよりそろっています。"}, {"t": 508.03333333333336, "x": "前の車や人にぶつかりそうな時に止まるブレーキは、全部に付きます。"}, {"t": 513.5333333333333, "x": "後ろへ下がる時に止まろうとするブレーキも、全部に付きます。"}, {"t": 518.5666666666667, "x": "後ろの物に近づくと音で知らせるセンサーも全部に付きます。"}, {"t": 523.6666666666666, "x": "斜め後ろの車を知らせる見張りも、全部の形に付いています。"}, {"t": 529.0, "x": "降りる時に、後ろから来る車を知らせる働きもあります。"}, {"t": 533.5333333333333, "x": "ドアを開ける前に気づけるのは、とても心強い仕組みです。"}, {"t": 538.0666666666667, "x": "車線から外れそうな時に知らせる仕組みも、全部に付きます。"}, {"t": 542.9, "x": "長く運転して疲れたころに、休みを促す働きもあります。"}, {"t": 548.0333333333333, "x": "暗くなると明かりを自動でつける仕組みも、全部に付いています。"}, {"t": 552.9666666666667, "x": "雨の量に合わせて動く前のワイパーも、全部に付いています。"}, {"t": 557.9666666666667, "x": "体を守る袋は、運転席と助手席の前に付いています。"}, {"t": 562.6333333333333, "x": "座席の横から頭と胸を守る袋も、NR-Aという形を除いて付きます。"}, {"t": 569.1, "x": "前の車について走る仕組みは、形によって付きかたが違います。"}, {"t": 574.1333333333333, "x": "止まるところまでついていく形は、上のオートマに付いています。"}, {"t": 578.8, "x": "S Special Packageのオートマは、注文の時に足すことができます。"}, {"t": 583.4, "x": "運転席と助手席の暖かい座席も含めて、11万円の組み合わせです。"}, {"t": 589.4, "x": "この暖かい座席は、本革の座席が付く形なら初めから付いています。"}, {"t": 595.0, "x": "小回りは回る円の半径が4.7メートルで、よく曲がります。"}, {"t": 600.3, "x": "ただ幅は1735ミリで、軽より大きな幅があります。"}, {"t": 605.3333333333334, "x": "燃費はオートマで1リットルあたり17.3キロです。"}, {"t": 609.6333333333333, "x": "手で変える形では16.9キロで、燃料の入る量は40リットルです。"}, {"t": 615.7333333333333, "x": "ハイオクが入れられない時は、レギュラーも使えます。"}, {"t": 619.5666666666667, "x": "ただし力が落ちるとマツダは書いています。"}, {"t": 624.5333333333333, "x": "ここまで聞いて、それでも乗りたいかたもいるはずです。"}, {"t": 628.5666666666667, "x": "店長が出す条件は次の5つです。"}, {"t": 631.8, "x": "1つ目は、お店で5回続けて乗り降りして、ひざと腰が痛まないことです。"}, {"t": 637.5333333333333, "x": "2つ目は、ふだん乗るのがご自分と、もう一人までであることです。"}, {"t": 642.8, "x": "3つ目は、家にもう一台の車があるか、荷物の多い用事がないことです。"}, {"t": 649.3666666666667, "x": "4つ目は、必ずオートマの形を選ぶことです。"}, {"t": 653.2333333333333, "x": "5つ目は、屋根の開け閉めを座ったまま苦にせずできることです。"}, {"t": 658.1666666666666, "x": "5つ全部がそろうなら、店長はもう止めません。"}, {"t": 662.2333333333333, "x": "楽しい車ですから、どうぞ長く乗ってください。"}, {"t": 666.0, "x": "乗る時はご家族にも一度助手席に座ってもらいましょう。"}, {"t": 669.8333333333334, "x": "乗り降りのようすを見てもらうと、心配の中身がはっきりします。"}, {"t": 674.4666666666667, "x": "1つでも欠けるなら、代わりに見てほしい車があります。"}, {"t": 678.9333333333333, "x": "同じマツダのCX-30で、いちばん手ごろな20Cは264万円です。"}, {"t": 685.2666666666667, "x": "ロードスターのオートマより、62万7000円安くなります。"}, {"t": 689.9666666666667, "x": "5人乗りで、後ろにもドアがあります。"}, {"t": 693.1333333333333, "x": "幅は1795ミリで、ロードスターより60ミリ広い車です。"}, {"t": 698.8666666666667, "x": "車の底と地面のすき間は175ミリで、座る位置も高めです。"}, {"t": 704.9333333333333, "x": "中の天井までの高さは1211ミリで、ロードスターより156ミリ高くなります。"}, {"t": 712.2333333333333, "x": "変速はオートマだけで、踏み間違いに備える仕組みは全部に付きます。"}, {"t": 717.5, "x": "止めておくブレーキはボタン式です。"}, {"t": 720.3666666666667, "x": "信号待ちで止まったままにする働きも付いています。"}, {"t": 724.0, "x": "運転席はレバーで座面の高さを変えられます。"}, {"t": 727.7666666666667, "x": "ひざの前を守る袋や、窓の側を守る袋も全部に付きます。"}, {"t": 733.1333333333333, "x": "ただし重さは1420キロで、ロードスターのオートマより350キロ重くなります。"}, {"t": 740.0333333333333, "x": "燃料はレギュラーで、燃費は1リットルあたり16.2キロです。"}, {"t": 745.1333333333333, "x": "ただ回る円の半径は5.3メートルで、ロードスターより大回りです。"}, {"t": 750.9333333333333, "x": "細い道の多い町では、お店のまわりを試しに走ってみてください。"}, {"t": 757.7333333333333, "x": "最後に今日のお話をまとめます。"}, {"t": 760.3666666666667, "x": "ロードスターは低くて軽い、屋根が開く2人乗りの車です。"}, {"t": 764.9666666666667, "x": "高さは1235ミリで、CX-30より30センチほど低い車です。"}, {"t": 771.6666666666666, "x": "座席は2つで、トランクは約130リットルです。"}, {"t": 775.7666666666667, "x": "屋根は手で開け閉めし、ボタンで動かすならRFになります。"}, {"t": 780.3666666666667, "x": "踏み間違いに備える仕組みは、オートマの形にだけ付きます。"}, {"t": 784.9333333333333, "x": "だから毎日の足の一台としては店長は一度止めます。"}, {"t": 789.5666666666667, "x": "条件が5つそろうなら、オートマの形を選んで乗ってください。"}, {"t": 794.2333333333333, "x": "欠けるなら、5人乗りでオートマだけのCX-30を見比べましょう。"}, {"t": 799.4666666666667, "x": "今日の数字は、12月の初めにマツダが出している表で見たものです。"}, {"t": 804.7666666666667, "x": "改良が入ると、値段や装備は変わることがあります。"}, {"t": 809.0666666666667, "x": "買う前にはお店で、その時のいちばん新しい表を見せてもらってください。"}, {"t": 814.3333333333334, "x": "ご意見やロードスターの思い出があれば、コメントで教えてください。"}, {"t": 818.7666666666667, "x": "次の動画で、またお目にかかりましょう。"}], "w": 720, "h": 405, "n_cuts": 0, "noimage": true};
+const a=document.getElementById('a');
+const now=document.getElementById('now'), nl=document.getElementById('nextline');
+const pp=document.getElementById('pp'), sk=document.getElementById('sk');
+const tm=document.getElementById('tm'), bdg=document.getElementById('bdg');
+const SMOOTH=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+document.getElementById('ttl').innerHTML=D.name+
+  '<span class="meta">'+fmt(D.dur)+'　字幕'+D.subs.length+'　（音声＋字幕だけ）</span>';
+
+function fmt(s){s=Math.max(0,s|0);return (s/60|0)+':'+String(s%60).padStart(2,'0')}
+function subIdx(t){let lo=0,hi=D.subs.length-1,r=-1;
+  while(lo<=hi){const m=(lo+hi)>>1; if(D.subs[m].t<=t){r=m;lo=m+1}else hi=m-1} return r}
+
+let cur=-2;
+function paint(t){
+  const i=subIdx(t);
+  if(i!==cur){cur=i;
+    now.textContent = i<0 ? (D.subs.length?'（ここはまだ字幕がありません）'
+                                          :'（この回に字幕はありません）')
+                         : D.subs[i].x;
+    const n=D.subs[i+1]; nl.textContent = n ? '次　'+n.x : '';
+    bdg.textContent = D.subs.length ? '字幕 '+(i+1)+' / '+D.subs.length : '字幕なし';
+    mark('subs',i);
+  }
+  tm.textContent=fmt(t)+' / '+fmt(D.dur);
+  if(!sk.dragging) sk.value=Math.round(t/D.dur*1000);
+}
+function mark(pane,i){
+  const el=document.getElementById(pane);
+  if(el.dataset.on==i) return; el.dataset.on=i;
+  el.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
+  const t=el.children[i]; if(!t) return; t.classList.add('on');
+  if(!el.hidden){const r=t.offsetTop-el.clientHeight/2; el.scrollTo({top:r,behavior:SMOOTH})}
+}
+
+D.subs.forEach(s=>{const d=document.createElement('div');d.className='row';
+  d.innerHTML='<b></b><span></span>';
+  d.querySelector('b').textContent=fmt(s.t);
+  d.querySelector('span').textContent=s.x;
+  d.onclick=()=>go(s.t); document.getElementById('subs').appendChild(d)});
+const mk=document.getElementById('mk');
+D.subs.forEach(s=>{const i=document.createElement('i');
+  i.style.left=(s.t/D.dur*100)+'%'; mk.appendChild(i)});
+
+function go(t){a.currentTime=Math.min(Math.max(0,t)+0.01,Math.max(0.05,D.dur-0.05)); paint(a.currentTime)}
+pp.onclick=()=>a.paused?a.play():a.pause();
+const SPEEDS=[1,1.25,1.5,1.75,2,3,0.75],SPN=['等速','1.25倍','1.5倍','1.75倍','2倍','3倍','0.75倍'];
+let si=0; const sp=document.getElementById('sp');
+sp.onclick=()=>{si=(si+1)%SPEEDS.length; a.playbackRate=SPEEDS[si];
+  a.preservesPitch=a.mozPreservesPitch=a.webkitPreservesPitch=true; sp.textContent=SPN[si]};
+a.onplay=()=>pp.textContent='❚❚ 停止'; a.onpause=()=>pp.textContent='▶ 再生';
+a.ontimeupdate=()=>paint(a.currentTime);
+sk.oninput=()=>{sk.dragging=1; go(sk.value/1000*D.dur)};
+sk.onchange=()=>sk.dragging=0;
+document.getElementById('pv').onclick=()=>{const i=subIdx(a.currentTime);
+  go(i>0?D.subs[i-1].t:0)};
+document.getElementById('nx').onclick=()=>{const i=subIdx(a.currentTime);
+  if(i+1<D.subs.length) go(D.subs[i+1].t)};
+addEventListener('keydown',e=>{const k=e.key;
+  if(k===' '){e.preventDefault();pp.onclick()}
+  else if(k==='ArrowRight')go(a.currentTime+5); else if(k==='ArrowLeft')go(a.currentTime-5);
+  else if(k==='ArrowDown'){e.preventDefault();document.getElementById('nx').onclick()}
+  else if(k==='ArrowUp'){e.preventDefault();document.getElementById('pv').onclick()}
+  else if(k==='s'||k==='S')sp.onclick()});
+paint(0);
+</script>
