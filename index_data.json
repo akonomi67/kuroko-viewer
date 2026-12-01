@@ -360,21 +360,9 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "126",
-     "title": "ハスラーとクロスビーどっち",
-     "slug": "kuruma-126",
-     "url": null
-    },
-    {
      "no": "127",
      "title": "ハリアーとRAV4どっち",
      "slug": "kuruma-127",
-     "url": null
-    },
-    {
-     "no": "128",
-     "title": "セレナとヴォクシーどっち",
-     "slug": "kuruma-128",
      "url": null
     },
     {
@@ -392,6 +380,6 @@
    ]
   }
  ],
- "total": 57,
+ "total": 55,
  "ready": 43
 }
