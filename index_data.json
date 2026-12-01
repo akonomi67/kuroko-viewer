@@ -408,12 +408,6 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "122",
-     "title": "ルークスとデリカミニどっち",
-     "slug": "kuruma-122",
-     "url": null
-    },
-    {
      "no": "123",
      "title": "ノアとステップワゴンどっち",
      "slug": "kuruma-123",
@@ -434,6 +428,6 @@
    ]
   }
  ],
- "total": 64,
+ "total": 63,
  "ready": 43
 }
