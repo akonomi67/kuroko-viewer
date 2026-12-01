@@ -408,12 +408,6 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "121",
-     "title": "フロンクスとヤリスクロスどっち",
-     "slug": "kuruma-121",
-     "url": null
-    },
-    {
      "no": "122",
      "title": "ルークスとデリカミニどっち",
      "slug": "kuruma-122",
@@ -440,6 +434,6 @@
    ]
   }
  ],
- "total": 65,
+ "total": 64,
  "ready": 43
 }
