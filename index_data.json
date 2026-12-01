@@ -353,8 +353,39 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-060/"
     }
    ]
+  },
+  {
+   "channel": "となりの車屋さん",
+   "label": "となりの車屋さん",
+   "code": "kuruma",
+   "items": [
+    {
+     "no": "126",
+     "title": "ハスラーとクロスビーどっち",
+     "slug": "kuruma-126",
+     "url": null
+    },
+    {
+     "no": "127",
+     "title": "ハリアーとRAV4どっち",
+     "slug": "kuruma-127",
+     "url": null
+    },
+    {
+     "no": "128",
+     "title": "セレナとヴォクシーどっち",
+     "slug": "kuruma-128",
+     "url": null
+    },
+    {
+     "no": "129",
+     "title": "ロードスターを勧めない理由",
+     "slug": "kuruma-129",
+     "url": null
+    }
+   ]
   }
  ],
- "total": 52,
+ "total": 56,
  "ready": 43
 }
