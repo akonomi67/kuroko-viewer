@@ -36,6 +36,12 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-160/"
     },
     {
+     "no": "162",
+     "title": "編集用",
+     "slug": "jiken-162",
+     "url": null
+    },
+    {
      "no": "163",
      "title": "編集用",
      "slug": "jiken-163",
@@ -407,12 +413,6 @@
    "label": "となりの車屋さん",
    "code": "kuruma",
    "items": [
-    {
-     "no": "123",
-     "title": "ノアとステップワゴンどっち",
-     "slug": "kuruma-123",
-     "url": null
-    },
     {
      "no": "124",
      "title": "アルファードを勧めない理由",
