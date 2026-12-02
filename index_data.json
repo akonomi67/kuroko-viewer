@@ -87,7 +87,7 @@
      "no": "169",
      "title": "編集用",
      "slug": "jiken-169",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-169/"
     },
     {
      "no": "170",
@@ -252,6 +252,18 @@
      "title": "うそのつき方が逆_恋人につく小さなうそ男は自分を守るため女は相手を守るためにつく",
      "slug": "renai-124",
      "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-124/"
+    },
+    {
+     "no": "126",
+     "title": "おごりの意味が逆_初デートの会計で男は払って本気を見せ女は財布を出して気づかいを見せる",
+     "slug": "renai-126",
+     "url": null
+    },
+    {
+     "no": "127",
+     "title": "好きなタイプを聞く理由が逆_付き合う前の会話で男は脈があるかを探り女は相手の人柄を知ろうとしている",
+     "slug": "renai-127",
+     "url": null
     }
    ]
   },
@@ -439,6 +451,6 @@
    ]
   }
  ],
- "total": 66,
- "ready": 49
+ "total": 68,
+ "ready": 50
 }
