@@ -113,6 +113,12 @@
      "title": "編集用",
      "slug": "showa-302",
      "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-302/"
+    },
+    {
+     "no": "303",
+     "title": "編集用",
+     "slug": "showa-303",
+     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-303/"
     }
    ]
   },
@@ -464,6 +470,6 @@
    ]
   }
  ],
- "total": 69,
- "ready": 59
+ "total": 70,
+ "ready": 60
 }
