@@ -98,6 +98,19 @@
    ]
   },
   {
+   "channel": "昭和プレイバック",
+   "label": "昭和プレイバック",
+   "code": "showa",
+   "items": [
+    {
+     "no": "301",
+     "title": "編集用",
+     "slug": "showa-301",
+     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-301/"
+    }
+   ]
+  },
+  {
    "channel": "たぬきの2chお金スレまとめ",
    "label": "たぬき",
    "code": "tanuki",
@@ -463,6 +476,6 @@
    ]
   }
  ],
- "total": 70,
- "ready": 55
+ "total": 71,
+ "ready": 56
 }
