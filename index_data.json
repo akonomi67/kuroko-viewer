@@ -6,36 +6,6 @@
    "code": "jiken",
    "items": [
     {
-     "no": "156",
-     "title": "編集用",
-     "slug": "jiken-156",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-156/"
-    },
-    {
-     "no": "157",
-     "title": "編集用",
-     "slug": "jiken-157",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-157/"
-    },
-    {
-     "no": "158",
-     "title": "編集用",
-     "slug": "jiken-158",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-158/"
-    },
-    {
-     "no": "159",
-     "title": "編集用",
-     "slug": "jiken-159",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-159/"
-    },
-    {
-     "no": "160",
-     "title": "編集用",
-     "slug": "jiken-160",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-160/"
-    },
-    {
      "no": "161",
      "title": "編集用",
      "slug": "jiken-161",
@@ -119,6 +89,24 @@
      "title": "編集用",
      "slug": "showa-303",
      "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-303/"
+    },
+    {
+     "no": "305",
+     "title": "編集用",
+     "slug": "showa-305",
+     "url": null
+    },
+    {
+     "no": "306",
+     "title": "編集用",
+     "slug": "showa-306",
+     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-306/"
+    },
+    {
+     "no": "308",
+     "title": "編集用",
+     "slug": "showa-308",
+     "url": null
     }
    ]
   },
@@ -470,6 +458,6 @@
    ]
   }
  ],
- "total": 70,
- "ready": 60
+ "total": 68,
+ "ready": 56
 }
