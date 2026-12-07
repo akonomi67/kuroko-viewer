@@ -547,12 +547,6 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "135",
-     "title": "ライズとWR-Vどっち",
-     "slug": "kuruma-135",
-     "url": null
-    },
-    {
      "no": "136",
      "title": "プリウスとアクアどっち",
      "slug": "kuruma-136",
@@ -579,6 +573,6 @@
    ]
   }
  ],
- "total": 87,
+ "total": 86,
  "ready": 69
 }
