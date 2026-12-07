@@ -504,6 +504,12 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-060/"
     },
     {
+     "no": "62",
+     "title": "062_編集用",
+     "slug": "koukouyakyu-062",
+     "url": null
+    },
+    {
      "no": "63",
      "title": "063_編集用",
      "slug": "koukouyakyu-063",
@@ -517,12 +523,6 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "133",
-     "title": "クロストレックとCX-30どっち",
-     "slug": "kuruma-133",
-     "url": null
-    },
-    {
      "no": "134",
      "title": "ランドクルーザー250を勧めない理由",
      "slug": "kuruma-134",
@@ -532,6 +532,12 @@
      "no": "136",
      "title": "プリウスとアクアどっち",
      "slug": "kuruma-136",
+     "url": null
+    },
+    {
+     "no": "137",
+     "title": "ノートとオーラどっち",
+     "slug": "kuruma-137",
      "url": null
     },
     {
@@ -555,6 +561,6 @@
    ]
   }
  ],
- "total": 83,
+ "total": 84,
  "ready": 65
 }
