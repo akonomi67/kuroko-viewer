@@ -538,6 +538,12 @@
      "title": "069_編集用",
      "slug": "koukouyakyu-069",
      "url": null
+    },
+    {
+     "no": "70",
+     "title": "070_編集用",
+     "slug": "koukouyakyu-070",
+     "url": null
     }
    ]
   },
@@ -561,6 +567,6 @@
    ]
   }
  ],
- "total": 84,
+ "total": 85,
  "ready": 71
 }
