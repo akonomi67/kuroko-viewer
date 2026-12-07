@@ -547,12 +547,6 @@
    "code": "kuruma",
    "items": [
     {
-     "no": "136",
-     "title": "プリウスとアクアどっち",
-     "slug": "kuruma-136",
-     "url": null
-    },
-    {
      "no": "137",
      "title": "ノートとオーラどっち (1)",
      "slug": "kuruma-137",
@@ -567,6 +561,6 @@
    ]
   }
  ],
- "total": 85,
+ "total": 84,
  "ready": 70
 }
