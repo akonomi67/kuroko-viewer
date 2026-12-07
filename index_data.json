@@ -123,7 +123,7 @@
      "no": "180",
      "title": "編集用",
      "slug": "jiken-180",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-180/"
     }
    ]
   },
@@ -514,12 +514,6 @@
      "title": "063_編集用",
      "slug": "koukouyakyu-063",
      "url": null
-    },
-    {
-     "no": "65",
-     "title": "065_編集用",
-     "slug": "koukouyakyu-065",
-     "url": null
     }
    ]
   },
@@ -528,6 +522,12 @@
    "label": "となりの車屋さん",
    "code": "kuruma",
    "items": [
+    {
+     "no": "134",
+     "title": "ランドクルーザー250を勧めない理由",
+     "slug": "kuruma-134",
+     "url": null
+    },
     {
      "no": "136",
      "title": "プリウスとアクアどっち",
@@ -568,5 +568,5 @@
   }
  ],
  "total": 85,
- "ready": 68
+ "ready": 69
 }
