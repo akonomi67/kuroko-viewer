@@ -546,27 +546,8 @@
      "url": null
     }
    ]
-  },
-  {
-   "channel": "となりの車屋さん",
-   "label": "となりの車屋さん",
-   "code": "kuruma",
-   "items": [
-    {
-     "no": "137",
-     "title": "ノートとオーラどっち (1)",
-     "slug": "kuruma-137",
-     "url": null
-    },
-    {
-     "no": "137",
-     "title": "ノートとオーラどっち",
-     "slug": "kuruma-137",
-     "url": null
-    }
-   ]
   }
  ],
- "total": 85,
+ "total": 83,
  "ready": 73
 }
