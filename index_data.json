@@ -534,6 +534,24 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-065/"
     },
     {
+     "no": "66",
+     "title": "066_編集用",
+     "slug": "koukouyakyu-066",
+     "url": null
+    },
+    {
+     "no": "67",
+     "title": "067_編集用",
+     "slug": "koukouyakyu-067",
+     "url": null
+    },
+    {
+     "no": "68",
+     "title": "068_編集用",
+     "slug": "koukouyakyu-068",
+     "url": null
+    },
+    {
      "no": "69",
      "title": "069_編集用",
      "slug": "koukouyakyu-069",
@@ -543,11 +561,11 @@
      "no": "70",
      "title": "070_編集用",
      "slug": "koukouyakyu-070",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-070/"
     }
    ]
   }
  ],
- "total": 83,
- "ready": 73
+ "total": 86,
+ "ready": 74
 }
