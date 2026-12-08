@@ -6,36 +6,6 @@
    "code": "jiken",
    "items": [
     {
-     "no": "161",
-     "title": "編集用",
-     "slug": "jiken-161",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-161/"
-    },
-    {
-     "no": "162",
-     "title": "編集用",
-     "slug": "jiken-162",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-162/"
-    },
-    {
-     "no": "163",
-     "title": "編集用",
-     "slug": "jiken-163",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-163/"
-    },
-    {
-     "no": "164",
-     "title": "編集用",
-     "slug": "jiken-164",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-164/"
-    },
-    {
-     "no": "165",
-     "title": "編集用",
-     "slug": "jiken-165",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-165/"
-    },
-    {
      "no": "166",
      "title": "編集用",
      "slug": "jiken-166",
@@ -486,36 +456,6 @@
    "code": "koukouyakyu",
    "items": [
     {
-     "no": "56",
-     "title": "056_編集用",
-     "slug": "koukouyakyu-056",
-     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-056/"
-    },
-    {
-     "no": "57",
-     "title": "057_編集用",
-     "slug": "koukouyakyu-057",
-     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-057/"
-    },
-    {
-     "no": "58",
-     "title": "058_編集用",
-     "slug": "koukouyakyu-058",
-     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-058/"
-    },
-    {
-     "no": "59",
-     "title": "059_編集用",
-     "slug": "koukouyakyu-059",
-     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-059/"
-    },
-    {
-     "no": "60",
-     "title": "060_編集用",
-     "slug": "koukouyakyu-060",
-     "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-060/"
-    },
-    {
      "no": "61",
      "title": "061_編集用",
      "slug": "koukouyakyu-061",
@@ -681,6 +621,6 @@
    ]
   }
  ],
- "total": 104,
- "ready": 88
+ "total": 94,
+ "ready": 78
 }
