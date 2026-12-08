@@ -349,6 +349,12 @@
      "title": "看病のされ方が逆_体調をくずした時男はそばにいてほしく女はそっと休ませてほしい",
      "slug": "renai-130",
      "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-130/"
+    },
+    {
+     "no": "131",
+     "title": "妬かせる理由が逆_わざと嫉妬させる時男は自分の値打ちを女は相手の本気を試している",
+     "slug": "renai-131",
+     "url": null
     }
    ]
   },
@@ -564,8 +570,111 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-koukouyakyu/koukouyakyu-070/"
     }
    ]
+  },
+  {
+   "channel": "となりの車屋さん",
+   "label": "となりの車屋さん",
+   "code": "kuruma",
+   "items": [
+    {
+     "no": "126",
+     "title": "ハスラーとクロスビーどっち",
+     "slug": "kuruma-126",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-126/"
+    },
+    {
+     "no": "127",
+     "title": "ハリアーとRAV4どっち",
+     "slug": "kuruma-127",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-127/"
+    },
+    {
+     "no": "128",
+     "title": "セレナとヴォクシーどっち",
+     "slug": "kuruma-128",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-128/"
+    },
+    {
+     "no": "129",
+     "title": "ロードスターを勧めない理由",
+     "slug": "kuruma-129",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-129/"
+    },
+    {
+     "no": "130",
+     "title": "N-BOXとデリカミニどっち",
+     "slug": "kuruma-130",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-130/"
+    },
+    {
+     "no": "131",
+     "title": "ヴェゼルとカローラクロスどっち",
+     "slug": "kuruma-131",
+     "url": null
+    },
+    {
+     "no": "132",
+     "title": "N-WGNとデイズどっち",
+     "slug": "kuruma-132",
+     "url": null
+    },
+    {
+     "no": "133",
+     "title": "クロストレックとCX-30どっち",
+     "slug": "kuruma-133",
+     "url": null
+    },
+    {
+     "no": "134",
+     "title": "ランドクルーザー250を勧めない理由",
+     "slug": "kuruma-134",
+     "url": null
+    },
+    {
+     "no": "135",
+     "title": "ライズとWR-Vどっち",
+     "slug": "kuruma-135",
+     "url": null
+    },
+    {
+     "no": "136",
+     "title": "プリウスとアクアどっち",
+     "slug": "kuruma-136",
+     "url": null
+    },
+    {
+     "no": "137",
+     "title": "ノートとオーラどっち (1)",
+     "slug": "kuruma-137",
+     "url": null
+    },
+    {
+     "no": "137",
+     "title": "ノートとオーラどっち",
+     "slug": "kuruma-137",
+     "url": null
+    },
+    {
+     "no": "138",
+     "title": "フォレスターとエクストレイルどっち",
+     "slug": "kuruma-138",
+     "url": null
+    },
+    {
+     "no": "139",
+     "title": "ジムニーノマドを勧めない理由",
+     "slug": "kuruma-139",
+     "url": null
+    },
+    {
+     "no": "140",
+     "title": "ハスラーとスペーシアギアどっち",
+     "slug": "kuruma-140",
+     "url": null
+    }
+   ]
   }
  ],
- "total": 86,
- "ready": 79
+ "total": 103,
+ "ready": 84
 }
