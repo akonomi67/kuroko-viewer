@@ -33,7 +33,7 @@
      "no": "170",
      "title": "編集用",
      "slug": "jiken-170",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-170/"
     },
     {
      "no": "171",
@@ -590,6 +590,12 @@
     },
     {
      "no": "137",
+     "title": "ノートとオーラどっち (1)",
+     "slug": "kuruma-137",
+     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-137/"
+    },
+    {
+     "no": "137",
      "title": "ノートとオーラどっち",
      "slug": "kuruma-137",
      "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-137/"
@@ -615,6 +621,6 @@
    ]
   }
  ],
- "total": 93,
- "ready": 89
+ "total": 94,
+ "ready": 91
 }
