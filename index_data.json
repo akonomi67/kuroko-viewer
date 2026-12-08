@@ -181,6 +181,12 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-308/"
     },
     {
+     "no": "309",
+     "title": "編集用",
+     "slug": "showa-309",
+     "url": null
+    },
+    {
      "no": "310",
      "title": "編集用",
      "slug": "showa-310",
@@ -354,7 +360,7 @@
      "no": "131",
      "title": "妬かせる理由が逆_わざと嫉妬させる時男は自分の値打ちを女は相手の本気を試している",
      "slug": "renai-131",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-131/"
     }
    ]
   },
@@ -675,6 +681,6 @@
    ]
   }
  ],
- "total": 103,
- "ready": 84
+ "total": 104,
+ "ready": 85
 }
