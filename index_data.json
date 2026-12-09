@@ -529,22 +529,10 @@
      "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-126/"
     },
     {
-     "no": "127",
-     "title": "ハリアーとRAV4どっち",
-     "slug": "kuruma-127",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-127/"
-    },
-    {
      "no": "128",
      "title": "セレナとヴォクシーどっち",
      "slug": "kuruma-128",
      "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-128/"
-    },
-    {
-     "no": "129",
-     "title": "ロードスターを勧めない理由",
-     "slug": "kuruma-129",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-129/"
     },
     {
      "no": "130",
@@ -621,6 +609,6 @@
    ]
   }
  ],
- "total": 94,
- "ready": 92
+ "total": 92,
+ "ready": 90
 }
