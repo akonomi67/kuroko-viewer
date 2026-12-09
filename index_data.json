@@ -51,7 +51,7 @@
      "no": "173",
      "title": "編集用",
      "slug": "jiken-173",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-173/"
     },
     {
      "no": "174",
@@ -63,7 +63,7 @@
      "no": "175",
      "title": "編集用",
      "slug": "jiken-175",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-175/"
     },
     {
      "no": "176",
@@ -81,7 +81,7 @@
      "no": "178",
      "title": "編集用",
      "slug": "jiken-178",
-     "url": null
+     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-178/"
     },
     {
      "no": "179",
@@ -622,5 +622,5 @@
   }
  ],
  "total": 94,
- "ready": 89
+ "ready": 92
 }
