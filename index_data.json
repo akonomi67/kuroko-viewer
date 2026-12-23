@@ -98,43 +98,6 @@
    ]
   },
   {
-   "channel": "昭和プレイバック",
-   "label": "昭和プレイバック",
-   "code": "showa",
-   "items": [
-    {
-     "no": "306",
-     "title": "編集用",
-     "slug": "showa-306",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-306/"
-    },
-    {
-     "no": "307",
-     "title": "編集用",
-     "slug": "showa-307",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-307/"
-    },
-    {
-     "no": "308",
-     "title": "編集用",
-     "slug": "showa-308",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-308/"
-    },
-    {
-     "no": "309",
-     "title": "編集用",
-     "slug": "showa-309",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-309/"
-    },
-    {
-     "no": "310",
-     "title": "編集用",
-     "slug": "showa-310",
-     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-310/"
-    }
-   ]
-  },
-  {
    "channel": "恋愛辞典",
    "label": "恋愛辞典",
    "code": "renai",
@@ -251,6 +214,6 @@
    ]
   }
  ],
- "total": 37,
- "ready": 36
+ "total": 32,
+ "ready": 31
 }
