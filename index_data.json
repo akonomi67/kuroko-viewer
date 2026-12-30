@@ -103,36 +103,6 @@
    "code": "renai",
    "items": [
     {
-     "no": "126",
-     "title": "おごりの意味が逆_初デートの会計で男は払って本気を見せ女は財布を出して気づかいを見せる",
-     "slug": "renai-126",
-     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-126/"
-    },
-    {
-     "no": "127",
-     "title": "好きなタイプを聞く理由が逆_付き合う前の会話で男は脈があるかを探り女は相手の人柄を知ろうとしている",
-     "slug": "renai-127",
-     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-127/"
-    },
-    {
-     "no": "128",
-     "title": "買い物の楽しみ方が逆_二人で出かけた時男は目当てのものを買って帰りたく女は見て回る時間を一緒に楽しみたい",
-     "slug": "renai-128",
-     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-128/"
-    },
-    {
-     "no": "129",
-     "title": "スキンシップの意味が逆_二人でいる時男は触れて近づこうとし女は気持ちが近づいてから触れたい",
-     "slug": "renai-129",
-     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-129/"
-    },
-    {
-     "no": "130",
-     "title": "看病のされ方が逆_体調をくずした時男はそばにいてほしく女はそっと休ませてほしい",
-     "slug": "renai-130",
-     "url": "https://akonomi67.github.io/kuroko-viewer-renai/renai-130/"
-    },
-    {
      "no": "131",
      "title": "妬かせる理由が逆_わざと嫉妬させる時男は自分の値打ちを女は相手の本気を試している",
      "slug": "renai-131",
@@ -145,36 +115,6 @@
    "label": "となりの車屋さん",
    "code": "kuruma",
    "items": [
-    {
-     "no": "131",
-     "title": "ヴェゼルとカローラクロスどっち",
-     "slug": "kuruma-131",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-131/"
-    },
-    {
-     "no": "132",
-     "title": "N-WGNとデイズどっち",
-     "slug": "kuruma-132",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-132/"
-    },
-    {
-     "no": "133",
-     "title": "クロストレックとCX-30どっち",
-     "slug": "kuruma-133",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-133/"
-    },
-    {
-     "no": "134",
-     "title": "ランドクルーザー250を勧めない理由",
-     "slug": "kuruma-134",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-134/"
-    },
-    {
-     "no": "135",
-     "title": "ライズとWR-Vどっち",
-     "slug": "kuruma-135",
-     "url": "https://akonomi67.github.io/kuroko-viewer-kuruma/kuruma-135/"
-    },
     {
      "no": "136",
      "title": "プリウスとアクアどっち",
@@ -214,6 +154,6 @@
    ]
   }
  ],
- "total": 32,
- "ready": 32
+ "total": 22,
+ "ready": 22
 }
