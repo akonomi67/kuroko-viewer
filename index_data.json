@@ -6,36 +6,6 @@
    "code": "jiken",
    "items": [
     {
-     "no": "166",
-     "title": "編集用",
-     "slug": "jiken-166",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-166/"
-    },
-    {
-     "no": "167",
-     "title": "編集用",
-     "slug": "jiken-167",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-167/"
-    },
-    {
-     "no": "168",
-     "title": "編集用",
-     "slug": "jiken-168",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-168/"
-    },
-    {
-     "no": "169",
-     "title": "編集用",
-     "slug": "jiken-169",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-169/"
-    },
-    {
-     "no": "170",
-     "title": "編集用",
-     "slug": "jiken-170",
-     "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-170/"
-    },
-    {
      "no": "171",
      "title": "編集用",
      "slug": "jiken-171",
@@ -94,6 +64,25 @@
      "title": "編集用",
      "slug": "jiken-180",
      "url": "https://akonomi67.github.io/kuroko-viewer-jiken/jiken-180/"
+    }
+   ]
+  },
+  {
+   "channel": "昭和プレイバック",
+   "label": "昭和プレイバック",
+   "code": "showa",
+   "items": [
+    {
+     "no": "311",
+     "title": "編集用",
+     "slug": "showa-311",
+     "url": null
+    },
+    {
+     "no": "317",
+     "title": "編集用",
+     "slug": "showa-317",
+     "url": null
     }
    ]
   },
@@ -166,6 +155,6 @@
    ]
   }
  ],
- "total": 24,
- "ready": 24
+ "total": 21,
+ "ready": 19
 }
