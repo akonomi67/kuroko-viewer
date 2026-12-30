@@ -79,9 +79,45 @@
      "url": null
     },
     {
+     "no": "312",
+     "title": "編集用",
+     "slug": "showa-312",
+     "url": null
+    },
+    {
+     "no": "314",
+     "title": "編集用",
+     "slug": "showa-314",
+     "url": null
+    },
+    {
+     "no": "315",
+     "title": "編集用",
+     "slug": "showa-315",
+     "url": "https://akonomi67.github.io/kuroko-viewer-showa/showa-315/"
+    },
+    {
+     "no": "316",
+     "title": "編集用",
+     "slug": "showa-316",
+     "url": null
+    },
+    {
      "no": "317",
      "title": "編集用",
      "slug": "showa-317",
+     "url": null
+    },
+    {
+     "no": "318",
+     "title": "編集用",
+     "slug": "showa-318",
+     "url": null
+    },
+    {
+     "no": "319",
+     "title": "編集用",
+     "slug": "showa-319",
      "url": null
     }
    ]
@@ -155,6 +191,6 @@
    ]
   }
  ],
- "total": 21,
- "ready": 19
+ "total": 27,
+ "ready": 20
 }
